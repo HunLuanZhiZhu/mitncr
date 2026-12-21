@@ -14,6 +14,14 @@
 > [!NOTE]
 > **Public draft · Approval requested.** The author sent MITNCR 1.0 to the [OSI license-review list](https://opensource.org/licenses/review-process). MITNCR has no OSI approval. [AGPLv3](https://opensource.org/license/agpl-3.0) is independently approved. The custom terms have had no legal review.
 
+### [Preview the 1.1 draft](drafts/MITNCR-1.1-draft.txt)
+
+The [1.0 text sent to OSI](LICENSE) remains unchanged. **1.1 is a separate proposal for comment** and has not been submitted to OSI or reviewed by counsel.
+
+- **Restored wording.** Sections 2 and 6 reproduce the grant, notice and disclaimer from the [MIT License](https://github.com/spdx/license-list-data/blob/main/text/MIT.txt), with line wrapping adjusted.
+- **Notice requirement.** Under Option B, keep the copyright notice and Sections 0–7 with the title and introductory text in all copies or substantial portions, including private copies. Include the whole file when distributing them.
+- **Same eligibility rules.** Sections 3–5 still qualify the entire permissive grant, including sublicensing. The draft offers no standalone MIT license. Option A and the complete AGPLv3 text are unchanged.
+
 ## Which option can I use?
 
 Start with one action or version. Follow **Yes** to the right or **No** down to the next question. Option A remains available throughout.
