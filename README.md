@@ -16,6 +16,16 @@
 
 ## Which option can I use?
 
+Start with one action or version. Follow **Yes** to the right or **No** down to the next question. Option A remains available throughout.
+
+<p align="center">
+  <img src="assets/decision.svg" width="620" alt="Check exclusions under §3, Claude processing under §4 and retained changes under §5. Any yes leaves only Option A for that use under MITNCR. Three no answers allow either option subject to its terms." />
+</p>
+
+For example, if you send a covered file to Claude for review under §4 and discard the response, **Option B excludes that submission**. You can still use B for an otherwise eligible, unchanged revision. If you apply the suggested fix, **check §5** for every version that keeps it.
+
+### Compare the terms
+
 | | A · AGPLv3 only | B · Custom MIT-style terms |
 | :--- | :--- | :--- |
 | **Who qualifies?** | Everyone, including Anthropic and its customers | Anyone outside the exclusions in §3 |
