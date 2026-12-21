@@ -1,5 +1,7 @@
 # MITNCR 1.0
 
+**English** · [简体中文](README.zh-CN.md)
+
 ![MIT No Claude — Reciprocity Edition. Option A offers AGPLv3 to everyone. Option B offers conditional MIT-style terms.](assets/mitncr.svg)
 
 <p align="center">
