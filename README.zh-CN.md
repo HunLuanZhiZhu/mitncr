@@ -86,7 +86,7 @@ MITNCR 并非要取代 MITNC 或 FAMIT，而是探索同一问题的另一种解
 
 ## 项目状态与参与讨论
 
-MITNCR 是公开提案，尚未获得 OSI 批准，也未经过专业法律审查。1.0 已提交 OSI 审查，1.1 草案尚未提交。AGPLv3 本身已获 OSI 批准。本文为中文说明，不替代英文许可证正文。
+MITNCR 是公开提案，尚未获得 OSI 批准，也未经过专业法律审查。AGPLv3 本身已获 OSI 批准。本文为中文说明，不替代英文许可证正文。
 
 欢迎通过 [Issue](https://github.com/HunLuanZhiZhu/mitncr/issues/new) 提供具体使用情形、条款编号及修改建议，请勿上传私人代码。
 

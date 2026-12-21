@@ -86,7 +86,7 @@ In addition to the three intellectual origins above, we credit the [MIT License]
 
 ## Project status and discussion
 
-MITNCR is a public proposal. It has no OSI approval and has not undergone professional legal review. Version 1.0 was submitted for [OSI review](https://opensource.org/licenses/review-process); the 1.1 draft has not been submitted. AGPLv3 itself is independently OSI-approved. The [English license text](LICENSE) governs; the Chinese README is explanatory and does not replace it.
+MITNCR is a public proposal. It has no OSI approval and has not undergone professional legal review. AGPLv3 itself is independently OSI-approved. The [English license text](LICENSE) governs; the Chinese README is explanatory and does not replace it.
 
 Please [open an issue](https://github.com/HunLuanZhiZhu/mitncr/issues/new) with a concrete scenario, the relevant section and suggested wording. Do not upload private code.
 
