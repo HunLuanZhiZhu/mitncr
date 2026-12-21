@@ -1,66 +1,76 @@
 # MITNCR 1.0
 
-**MIT No Claude — Reciprocity Edition**
+![MIT No Claude — Reciprocity Edition. Option A offers AGPLv3 to everyone. Option B offers conditional MIT-style terms.](assets/mitncr.svg)
 
-[Read the license](LICENSE) · [Get the single file](https://raw.githubusercontent.com/HunLuanZhiZhu/mitncr/main/LICENSE) · [Discuss the draft](https://github.com/HunLuanZhiZhu/mitncr/issues)
+<p align="center">
+  <a href="LICENSE"><strong>Read the license</strong></a> ·
+  <a href="https://raw.githubusercontent.com/HunLuanZhiZhu/mitncr/main/LICENSE">Get the single file</a> ·
+  <a href="#origins-and-credits">Origins</a> ·
+  <a href="https://github.com/HunLuanZhiZhu/mitncr/issues/new">Suggest a change</a>
+</p>
 
-Everyone can use the software under **AGPLv3**. An independent, MIT-style
-option allows proprietary distribution for eligible users and uses.
-That option excludes Anthropic, covered Claude processing, and certain
-versions developed with its results.
+**MIT No Claude — Reciprocity Edition** gives everyone an AGPLv3 option, including Anthropic. A second grant lets eligible developers distribute proprietary modifications without disclosing their source. That choice depends on who handles the code, what they send to Claude, and which changes they keep.
 
-**Status** — Public discussion draft. MITNCR has not been submitted to or
-approved by the Open Source Initiative (OSI). The custom option has not
-been reviewed by counsel. [AGPLv3](https://opensource.org/license/agpl-3.0)
-is independently OSI-approved.
+> [!NOTE]
+> **Public draft · Approval requested.** The author sent MITNCR 1.0 to the [OSI license-review list](https://opensource.org/licenses/review-process). MITNCR has no OSI approval. [AGPLv3](https://opensource.org/license/agpl-3.0) is independently approved. The custom terms have had no legal review.
 
-## Why name Claude?
+## Which option can I use?
 
-We want people who build AI tools to keep AI research open to independent
-developers. This proposal puts that choice in front of teams deciding
-which tools may read their code. It preserves an AGPLv3 path for everyone,
-including Anthropic. The invitation in Section 0 is entirely optional.
+| | A · AGPLv3 only | B · Custom MIT-style terms |
+| :--- | :--- | :--- |
+| **Who qualifies?** | Everyone, including Anthropic and its customers | Anyone outside the exclusions in §3 |
+| **Can I send code to Claude?** | No Claude-specific restriction. Check the AGPL obligations for your use. | The grant excludes processing covered by §4 and your use of affected versions under §5. |
+| **What if I distribute a modified version?** | Follow AGPLv3, including applicable source and notice requirements. | You can keep eligible changes private. Include the copyright notice and full license file as §2 requires. |
 
-## Which option applies?
+Choose either grant that covers your use. The restrictions in B apply only to B. The [full license](LICENSE) governs.
 
-Assume the developer is independent of Anthropic and otherwise eligible.
+### What changes when I use Claude Code?
 
-| What happens | Can I rely on the permissive option? |
-| --- | --- |
-| I subscribe to Claude but use it on a different project. | Yes. |
-| I ask Claude about an algorithm without sharing protected code. | Yes. |
-| I knowingly let Claude Code index the covered source. | No for that processing, even if I keep no edits. |
-| My editor routes a substantial part of the code to Claude and I know it. | No for that submission, even through a third party. |
-| I incorporate a fix based on that review. | No for my use of the covered work in versions retaining that change. |
-| I start again from an eligible revision and develop the fix independently. | Yes, if I meet the other terms. |
+Suppose you maintain a private fork and qualify for Option B. You enable Claude Code to index the entire fork, ask for a fix, and then decide whether to merge it.
 
-Using Claude does not automatically publish a repository or change the
-license of your own code. Check whether you have permission **before**
-sending code to a service. Under Option A, conveying copies can carry
-source obligations. Section 13 also requires those who modify the program
-to prominently offer corresponding source at no charge to users interacting
-with the modified version remotely over a network, if it supports that
-interaction. Read the [full terms](LICENSE) for the applicable conditions.
+| Step | Does Option B cover it? |
+| :--- | :--- |
+| Install Claude Code or subscribe to Claude | **Still eligible.** Installation or subscription alone changes nothing. |
+| Ask a general question without sharing protected code | **Yes.** No covered code enters the prompt or context. |
+| Knowingly let Claude Code index the source | **No for indexing.** Discarding the response does not undo the submission. |
+| Apply a fix based on the response | **No for your use of the affected version.** This includes later revisions that retain the change. |
+| Return to an eligible revision and develop a fix independently, without using the response | **Yes**, if you still meet the other conditions. |
 
-## Try it in a project
+<details>
+<summary><strong>What if my editor chooses the model automatically?</strong></summary>
 
-1. Confirm you have authority to offer both options for the covered code.
-   Check third-party licenses and obtain permission from contributors where needed.
-2. Copy [LICENSE](LICENSE) into the project root and replace `[YEAR]` and
-   `[COPYRIGHT HOLDER]` at the top. Keep the appended AGPL text intact.
-3. Identify the covered files, publish their source, and clearly mark
-   third-party exceptions. Ask contributors to agree to both options.
+Section 4 covers the work or a substantial part of its copyrightable expression. It applies when you know, or reasonably should know from documentation or configuration, that a tool will submit it for covered processing. Check automatic context sharing, indexing and model routing before enabling them. An intermediary can still route code to Claude.
 
-Only the license file is needed to carry the terms. This README is a guide.
-Do not label the project simply `MIT`. `MITNCR-1.0` is a project label.
+</details>
 
-## Help review the draft
+<details>
+<summary><strong>Does a Claude request force me to publish my repository?</strong></summary>
 
-Would a developer know when an editor sends code to Claude? How should
-Section 5 handle a patch independently recreated after a review? Please
-[open an issue](https://github.com/HunLuanZhiZhu/mitncr/issues/new) with
-a concrete example and suggested wording. Avoid posting private code.
+No. A request does not automatically relicense your code. Check your rights before submitting code to a service. Under Option A, conveying copies may carry source obligations. Under AGPLv3 §13, if you modify the program and your version supports remote network interaction, you must prominently offer all users interacting with it that way free access to its corresponding source.
 
-Inspired by [MITNC](https://github.com/the-shop/mitnc) and community
-discussion of [the Open Source Definition](https://opensource.org/osd).
-This is an independent proposal. Seek legal advice before adoption.
+</details>
+
+## Use the template
+
+1. **Check rights.** Confirm that you can offer both grants. Identify third-party exceptions and obtain contributor permission where necessary.
+2. **Copy [`LICENSE`](https://raw.githubusercontent.com/HunLuanZhiZhu/mitncr/main/LICENSE).** Replace `[YEAR]` and `[COPYRIGHT HOLDER]` at the top. Keep the appended AGPLv3 text intact. The banner and README are optional.
+3. **Mark the scope.** Identify covered files, make the source available and explain both choices to contributors. Use `MITNCR-1.0` as a project label. A plain `MIT` label would misstate the terms.
+
+## Origins and credits
+
+We want independent researchers to be free to study and build AI systems. We name Anthropic because we want teams to consider its research restrictions when deciding which tools may process their code.
+
+| Source | What it contributed |
+| :--- | :--- |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | The name and the idea of withholding MIT-style permissions from Anthropic. MITNCR also addresses developers who send covered code to Claude and keeps Option A open to everyone. |
+| [huangxp12/FAMIT](https://github.com/huangxp12/FAMIT) | The satirical three-repetition ritual in Section 0. Participation here is entirely voluntary. |
+| [MIT License](https://opensource.org/license/mit) | The model for broad permissions, notice retention and a warranty disclaimer. Option B adds its own eligibility rules. |
+| [GNU AGPLv3](https://www.gnu.org/licenses/agpl-3.0.en.html) | The complete, unmodified license for Option A, included in the same file. |
+
+**Community discussion.** TravailleursNuit proposed pairing AGPLv3 with a separate permissive grant. Eric S. Raymond's critique of MITNC highlighted the non-discrimination rule in [Section 5 of the Open Source Definition](https://opensource.org/osd). These ideas shaped the draft. Credit does not imply endorsement.
+
+## Review the draft
+
+Does a universal AGPLv3 choice address the concerns raised by a selective second grant? How should §5 treat a patch recreated after a Claude review?
+
+[Open an issue](https://github.com/HunLuanZhiZhu/mitncr/issues/new) with a concrete example, the section involved and your suggested wording. Please leave private code out of examples.
